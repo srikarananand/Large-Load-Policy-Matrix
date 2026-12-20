@@ -6,6 +6,8 @@ How do public energy plans treat data centers and other large new loads? This pr
 
 **Report:** `docs/index.html` (enable GitHub Pages on `/docs`).
 
+**Requirements traceability matrix:** [`docs/requirements-traceability.md`](docs/requirements-traceability.md): the 8 policy requirements traced to each document, page and quote.
+
 ## What the published run found
 
 - All 11 documents were read (8 excerpted in a browser, the 3 New York volumes from supplied PDFs).
